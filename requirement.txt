@@ -1,0 +1,7 @@
+speechrecognition
+pyttsx3
+pyaudio
+torch
+transformers
+vosk
+sounddevice
